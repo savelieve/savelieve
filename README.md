@@ -47,6 +47,7 @@ Whether you need an MVP, an experienced engineering partner, or help improving a
 - **[Size](https://evgeny.click/portfolio/size)** — A fintech game built around simulated trading and skill-based competition.
 - **[Tomato.ai](https://evgeny.click/portfolio/tomato-ai)** — Production AI work involving speech and live-call latency constraints.
 - **[Flyzen](https://evgeny.click/portfolio/flyzen)** — A mobile product with offline functionality and user progress flows.
+- **[Maris](https://evgeny.click/portfolio/maris)** — A 3D apartment tour where you can compare views from 14 homes in a fictional Dubai Harbour tower.
 
 [More projects and case studies →](https://evgeny.click/portfolio)
 
